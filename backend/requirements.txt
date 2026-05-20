@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+requests
+feedparser
+python-dotenv
+openai
+google-api-python-client
+apscheduler
